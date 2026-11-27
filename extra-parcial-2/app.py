@@ -38,6 +38,8 @@ with gr.Blocks(title="Catálogo de Componentes Gradio") as demo:
                 value=[("Excelente", "POS"), (" resultado ", None), ("final", "TEMA")],
                 label="Etiquetas"
             )
+        with gr.Tab("Captura"):
+            gr.Image(value="captura.png", label="Captura", interactive=False)
 
 if __name__ == "__main__":
     demo.launch()
