@@ -1,8 +1,1 @@
-import gradio as gr
 
-with gr.Blocks() as demo:
-    gr.Markdown("# Vista de mi imagen")
-    gr.Image(value="captura.png", label="Mi captura", interactive=False)
-
-if __name__ == "__main__":
-    demo.launch()
